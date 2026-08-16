@@ -5,13 +5,12 @@
 </p>
 
 <p align="center">
-  <img src="Hero2.gif" width="100%" alt="Hero Banner"/>
+  <img src="Hero4.gif" width="100%" alt="Hero Banner"/>
 </p>
 
 <br>
 
 <h1 align="center">
-  <img src="Logo.png" width="48" align="center" alt="Logo"/>
   Registro de Clientes
 </h1>
 
@@ -146,54 +145,83 @@ Gestión y administración de recursos tecnológicos desplegados en Microsoft Az
 
 ---
 
-## Sistemas para Empresas bajo Contrato
+<h2 align="center">
+  Contracted Enterprise Systems
+</h2>
 
-Soluciones tecnológicas desarrolladas y mantenidas en el marco de acuerdos contractuales formales, con participación de responsables designados por la organización, definición explícita de funciones y seguimiento conforme a los lineamientos establecidos para cada proyecto.
+<p align="center">
+  Technology solutions developed and maintained under formal contractual agreements,
+  with designated organizational stakeholders, clearly defined responsibilities,
+  and structured oversight aligned with the requirements of each engagement.
+</p>
 
 <br>
+<br>
+
 <table width="100%" align="center">
 <tr>
 
-<td width="75%" valign="top">
+<td width="100%" valign="top">
 
 <table width="100%">
 <thead>
 <tr>
-<th width="35%" align="left">Nombre Empresa</th>
-<th width="30%" align="left">Tipo</th>
-<th width="15%" align="center">Precio</th>
-<th width="20%" align="center">Link</th>
+<th width="18%" align="center">Company</th>
+<th width="20%" align="center">Engagement Type</th>
+<th width="22%" align="center">Solution Architecture</th>
+<th width="25%" align="center">Contract Value</th>
+<th width="15%" align="center">Project</th>
 </tr>
 </thead>
 
 <tbody>
 
 <tr>
-<td>Empresa 1</td>
-<td>Sitio Web Corporativo</td>
-<td align="center">$0</td>
-<td align="center"><a href="#">Ver Proyecto</a></td>
+<td align="center" valign="middle">Enerlab Energias Renovables</td>
+<td align="center" valign="middle">Corporate Digital Platform</td>
+<td align="center" valign="middle">Web Development · Cloud Infrastructure · DataBase · Host</td>
+<td align="center" valign="middle">$400.000</td>
+<td align="center" valign="middle">
+<br>
+<a href="https://1drv.ms/v/c/96a553c752747ac6/IQAWpPvQrZESQb27Bl9XuPMaAbp5R6qjeXuEILj3glZuI_k?e=FPp20U">OneDrive</a>
+<br>
+</td>
 </tr>
 
 <tr>
-<td>Empresa 2</td>
-<td>Landing Page</td>
-<td align="center">$0</td>
-<td align="center"><a href="#">Ver Proyecto</a></td>
+<td align="center" valign="middle">Bus Detailing</td>
+<td align="center" valign="middle">Integrated Digital Commerce Platform</td>
+<td align="center" valign="middle">Web Development · E-Commerce · Cloud Infrastructure · Host</td>
+<td align="center" valign="middle">-</td>
+<td align="center" valign="middle">
+<br>
+<a href="https://1drv.ms/v/c/96a553c752747ac6/IQCw9Y_yh2JBRJQFl-q0odYPAfZghIgVMhcfVgnVLlEMDLI?e=f6yfUz">Prototype 1</a>
+<br>
+</td>
 </tr>
 
 <tr>
-<td>Empresa 3</td>
-<td>E-Commerce</td>
-<td align="center">$0</td>
-<td align="center"><a href="#">Ver Proyecto</a></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle">
+<br>
+<a href="#"></a>
+<br>
+</td>
 </tr>
 
 <tr>
-<td>Empresa 4</td>
-<td>Portal Web</td>
-<td align="center">$0</td>
-<td align="center"><a href="#">Ver Proyecto</a></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle">
+<br>
+<a href="#"></a>
+<br>
+</td>
 </tr>
 
 </tbody>
@@ -201,66 +229,92 @@ Soluciones tecnológicas desarrolladas y mantenidas en el marco de acuerdos cont
 
 </td>
 
-<td width="25%" align="center" valign="middle">
-
-<img src="Companies.png" width="240" alt="Logo"/>
-
-</td>
-
 </tr>
 </table>
+
+<br>
+
 <br>
 
 ---
 
-## Socios
+<h2 align="center">
+  Strategic Partners
+</h2>
 
-Red de aliados estratégicos que participan en iniciativas específicas, aportando experiencia, capacidades complementarias y acompañamiento profesional en la ejecución de proyectos.
+<p align="center">
+  A curated network of strategic partners providing specialized expertise,
+  complementary capabilities, and professional support across selected
+  initiatives and project engagements.
+</p>
+
+<br>
 
 <br>
 <table width="100%" align="center">
 <tr>
 
-<td width="75%" valign="top">
+<td width="100%" valign="top">
 
 <table width="100%">
 <thead>
 <tr>
-<th width="35%" align="left">Nombre Empresa</th>
-<th width="30%" align="left">Tipo</th>
-<th width="15%" align="center">Precio</th>
-<th width="20%" align="center">Link</th>
+<th width="18%" align="center">Partner</th>
+<th width="20%" align="center">Professional Role</th>
+<th width="22%" align="center">Area of Expertise</th>
+<th width="25%" align="center">Strategic Capability</th>
+<th width="15%" align="center">Profile</th>
 </tr>
 </thead>
 
 <tbody>
 
 <tr>
-<td>Empresa 1</td>
-<td>Sitio Web Corporativo</td>
-<td align="center">$0</td>
-<td align="center"><a href="#">Ver Proyecto</a></td>
+<td align="center" valign="middle">Franco Kuchurak</td>
+<td align="center" valign="middle">Web Developer & QA Engineer</td>
+<td align="center" valign="middle">Software Quality · Web Development</td>
+<td align="center" valign="middle">Client Operations · Quality Management</td>
+<td align="center" valign="middle">
+<br>
+<a href="https://www.linkedin.com/in/franco-kuchurak-73592238a/">LinkedIn</a>
+<br>
+</td>
 </tr>
 
 <tr>
-<td>Empresa 2</td>
-<td>Landing Page</td>
-<td align="center">$0</td>
-<td align="center"><a href="#">Ver Proyecto</a></td>
+<td align="center" valign="middle">Azariel Moreno</td>
+<td align="center" valign="middle">Full Stack Developer</td>
+<td align="center" valign="middle">Digital Platforms · Software Engineering</td>
+<td align="center" valign="middle">CEO · AzzADesigns · Project Leadership</td>
+<td align="center" valign="middle">
+<br>
+<a href="https://www.linkedin.com/in/azariel-moreno/">LinkedIn</a>
+<br>
+</td>
 </tr>
 
 <tr>
-<td>Empresa 3</td>
-<td>E-Commerce</td>
-<td align="center">$0</td>
-<td align="center"><a href="#">Ver Proyecto</a></td>
+<td align="center" valign="middle">Ian Kloster</td>
+<td align="center" valign="middle">Entrepreneur & Systems Engineer</td>
+<td align="center" valign="middle">Business Innovation · Systems Engineering</td>
+<td align="center" valign="middle">CEO · Entrepreneurs Club · Founder · NiTFy & OrderMe</td>
+<td align="center" valign="middle">
+<br>
+<a href="https://www.linkedin.com/in/klosterian/">LinkedIn</a>
+<br>
+</td>
 </tr>
 
 <tr>
-<td>Empresa 4</td>
-<td>Portal Web</td>
-<td align="center">$0</td>
-<td align="center"><a href="#">Ver Proyecto</a></td>
+<td align="center" valign="middle">Mariano Pineda</td>
+<td align="center" valign="middle">CEO & Founder · Darkcell</td>
+<td align="center" valign="middle">Technology Commerce · Sales & Communications</td>
+<td align="center" valign="middle">USD Exchange · Mobile Commerce · Commercial Operations</td>
+<td align="center" valign="middle">
+<br>
+<a href="https://www.instagram.com/darkcell_mdp?igsh=b2phaWt0ZDY2bHBs">Instagram</a>
+<br>
+</td>
 </tr>
 
 </tbody>
@@ -268,15 +322,8 @@ Red de aliados estratégicos que participan en iniciativas específicas, aportan
 
 </td>
 
-<td width="25%" align="center" valign="middle">
-
-<img src="Partners.png" width="240" alt="Logo"/>
-
-</td>
-
 </tr>
 </table>
-
 <br>
 
 ---
