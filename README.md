@@ -1,67 +1,104 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Dakota-Founder_%26_Business_Lead-1E293B?style=flat-square" />
-  <img src="https://img.shields.io/badge/Strategic-Partnerships-C9A227?style=flat-square" />
-  <img src="https://img.shields.io/badge/Business-Growth_%26_Development-475569?style=flat-square" />
-</p>
-
-<p align="center">
-  <img src="Hero4.gif" width="100%" alt="Hero Banner"/>
+  <img src="https://img.shields.io/badge/Enterprise-Solutions-16A34A?style=flat&labelColor=14532D" />
+  <img src="https://img.shields.io/badge/Strategic-Partnerships-16A34A?style=flat&labelColor=14532D" />
+  <img src="https://img.shields.io/badge/Cloud-Operations-16A34A?style=flat&labelColor=14532D" />
+  <img src="https://img.shields.io/badge/Digital-Commerce-16A34A?style=flat&labelColor=14532D" />
+  <img src="https://img.shields.io/badge/Business-Development-16A34A?style=flat&labelColor=14532D" />
+  <a href="https://github.com/sponsors/DakotaB75">
+    <img src="https://img.shields.io/badge/GitHub-Sponsor-EA4AAA?style=flat&labelColor=9D174D&logo=github&logoColor=white" />
+  </a>
 </p>
 
 <br>
 
 <h1 align="center">
-  Registro de Clientes
+  Client & Enterprise Relations
 </h1>
 
-## Desarrollo Web
-
-Implementación de soluciones digitales desarrolladas bajo criterios de calidad, escalabilidad y sostenibilidad, orientadas a atender necesidades específicas de organizaciones, empresas e iniciativas institucionales.
+<p align="center">
+  Professional engagements, strategic partnerships, and technology solutions
+  delivered across selected organizations and business initiatives.
+</p>
 
 <br>
+
+<h2 align="center">
+  Web Solutions
+</h2>
+
+<p align="center">
+  Digital solutions engineered with a focus on quality, scalability, and sustainability,
+  designed to address the specific requirements of organizations, businesses,
+  and institutional initiatives.
+</p>
+
+<br>
+<br>
+
 <table width="100%" align="center">
 <tr>
 
-<td width="75%" valign="top">
+<td width="100%" valign="top">
 
 <table width="100%">
 <thead>
 <tr>
-<th width="35%" align="left">Nombre Empresa</th>
-<th width="30%" align="left">Tipo</th>
-<th width="15%" align="center">Precio</th>
-<th width="20%" align="center">Link</th>
+<th width="18%" align="center">Organization</th>
+<th width="20%" align="center">Engagement Type</th>
+<th width="22%" align="center">Cloud Architecture</th>
+<th width="25%" align="center">Service Value</th>
+<th width="15%" align="center">Engagement</th>
 </tr>
 </thead>
 
 <tbody>
 
 <tr>
-<td>Empresa 1</td>
-<td>Sitio Web Corporativo</td>
-<td align="center">$0</td>
-<td align="center"><a href="#">Ver Proyecto</a></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle">
+<br>
+<a href="#"></a>
+<br>
+</td>
 </tr>
 
 <tr>
-<td>Empresa 2</td>
-<td>Landing Page</td>
-<td align="center">$0</td>
-<td align="center"><a href="#">Ver Proyecto</a></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle">
+<br>
+<a href="#"></a>
+<br>
+</td>
 </tr>
 
 <tr>
-<td>Empresa 3</td>
-<td>E-Commerce</td>
-<td align="center">$0</td>
-<td align="center"><a href="#">Ver Proyecto</a></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle">
+<br>
+<a href="#"></a>
+<br>
+</td>
 </tr>
 
 <tr>
-<td>Empresa 4</td>
-<td>Portal Web</td>
-<td align="center">$0</td>
-<td align="center"><a href="#">Ver Proyecto</a></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle">
+<br>
+<a href="#"></a>
+<br>
+</td>
 </tr>
 
 </tbody>
@@ -69,64 +106,90 @@ Implementación de soluciones digitales desarrolladas bajo criterios de calidad,
 
 </td>
 
-<td width="25%" align="center" valign="middle">
-
-<img src="Developer.png" width="240" alt="Logo"/>
-
-</td>
-
 </tr>
 </table>
 
+<br>
 <br>
 
 ---
-## Administración de Entornos Microsoft Azure
+<h2 align="center">
+  Azure Cloud Operations
+</h2>
 
-Gestión y administración de recursos tecnológicos desplegados en Microsoft Azure, bajo criterios de control operativo, seguridad, trazabilidad y cumplimiento de lineamientos establecidos por cada organización.
+<p align="center">
+  Management and administration of cloud resources deployed on Microsoft Azure,
+  applying operational control, security, traceability, and governance practices
+  aligned with each organization's requirements.
+</p>
+
+<br>
+<br>
+
 <table width="100%" align="center">
 <tr>
 
-<td width="75%" valign="top">
+<td width="100%" valign="top">
 
 <table width="100%">
 <thead>
 <tr>
-<th width="35%" align="left">Nombre Empresa</th>
-<th width="30%" align="left">Tipo</th>
-<th width="15%" align="center">Precio</th>
-<th width="20%" align="center">Link</th>
+<th width="18%" align="center">Organization</th>
+<th width="20%" align="center">Engagement Type</th>
+<th width="22%" align="center">Cloud Architecture</th>
+<th width="25%" align="center">Service Value</th>
+<th width="15%" align="center">Engagement</th>
 </tr>
 </thead>
 
 <tbody>
 
 <tr>
-<td>Empresa 1</td>
-<td>Sitio Web Corporativo</td>
-<td align="center">$0</td>
-<td align="center"><a href="#">Ver Proyecto</a></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle">
+<br>
+<a href="#"></a>
+<br>
+</td>
 </tr>
 
 <tr>
-<td>Empresa 2</td>
-<td>Landing Page</td>
-<td align="center">$0</td>
-<td align="center"><a href="#">Ver Proyecto</a></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle">
+<br>
+<a href="#"></a>
+<br>
+</td>
 </tr>
 
 <tr>
-<td>Empresa 3</td>
-<td>E-Commerce</td>
-<td align="center">$0</td>
-<td align="center"><a href="#">Ver Proyecto</a></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle">
+<br>
+<a href="#"></a>
+<br>
+</td>
 </tr>
 
 <tr>
-<td>Empresa 4</td>
-<td>Portal Web</td>
-<td align="center">$0</td>
-<td align="center"><a href="#">Ver Proyecto</a></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle">
+<br>
+<a href="#"></a>
+<br>
+</td>
 </tr>
 
 </tbody>
@@ -134,14 +197,10 @@ Gestión y administración de recursos tecnológicos desplegados en Microsoft Az
 
 </td>
 
-<td width="25%" align="center" valign="middle">
-
-<img src="Microsoft Azure.png" width="240" alt="Logo"/>
-
-</td>
-
 </tr>
 </table>
+
+<br>
 
 ---
 
@@ -329,28 +388,26 @@ Gestión y administración de recursos tecnológicos desplegados en Microsoft Az
 ---
 <div align="center">
 
-## © Trazabilidad Documental, Resguardo de Evidencias y Cumplimiento Normativo
+## © Documentary Traceability, Evidence Preservation & Regulatory Compliance
 
 </div>
 
-La autora mantiene una política de registro, conservación de evidencias y trazabilidad documental respecto de situaciones que puedan afectar su actividad profesional, su identidad digital, la integridad de sus proyectos, la correcta atribución de los trabajos aquí documentados o el normal desarrollo de sus actividades académicas y laborales.
+The repository owner maintains a policy of documentation, evidence preservation, and documentary traceability concerning circumstances that may affect professional activities, digital identity, project integrity, the proper attribution of documented work, or the normal course of academic and professional activities.
 
-Con el objeto de garantizar la adecuada protección de la información, la identidad profesional y los activos documentales asociados a este repositorio, toda incidencia relevante podrá ser registrada, preservada y archivada junto con los antecedentes, evidencias y elementos de contexto que resulten pertinentes para su adecuada evaluación.
+To ensure the appropriate protection of information, professional identity, and documentary assets associated with this repository, any relevant incident may be formally documented, preserved, and archived together with the records, evidence, and contextual elements deemed pertinent for its proper assessment.
 
-Este repositorio se desarrolla bajo principios de respeto profesional, integridad académica, correcta atribución de autoría y utilización responsable de la información. En consecuencia, no se considera aceptable la reproducción no autorizada de contenidos, la apropiación de materiales, la suplantación de identidad profesional, el seguimiento persistente de actividades digitales, los intentos de contacto no solicitados o cualquier otra conducta que exceda los límites habituales de interacción dentro de entornos académicos, tecnológicos o profesionales.
+This repository operates under principles of professional respect, academic integrity, proper attribution of authorship, and responsible use of information. Accordingly, unauthorized reproduction of content, misappropriation of materials, impersonation of professional identity, persistent monitoring of digital activities, unsolicited contact attempts, or any other conduct exceeding the customary boundaries of interaction within academic, technological, or professional environments is not considered acceptable.
 
-En aquellos casos que así lo justifiquen, la información recopilada podrá ser remitida mediante los canales formales correspondientes a autoridades administrativas, organismos de seguridad, dependencias policiales, organismos especializados en delitos informáticos, asesores legales o instituciones competentes, exclusivamente con fines de verificación, resguardo documental, protección de derechos y tratamiento adecuado de los hechos conforme al marco normativo aplicable.
+Where circumstances warrant, collected information may be submitted through the appropriate formal channels to administrative authorities, law enforcement agencies, specialized cybercrime units, legal advisors, or other competent institutions, exclusively for purposes of verification, documentary preservation, protection of rights, and the appropriate handling of relevant matters in accordance with the applicable legal and regulatory framework.
 
-La existencia de registros, evidencias y mecanismos de trazabilidad asociados a este repositorio responde a criterios de integridad documental, responsabilidad profesional, protección de la autoría y adecuada gestión de la información, constituyendo parte de las medidas adoptadas para preservar la autenticidad, legitimidad y correcta atribución de los contenidos aquí publicados.
+The existence of records, evidence, and traceability mechanisms associated with this repository reflects principles of documentary integrity, professional responsibility, protection of authorship, and proper information governance. These measures form part of the safeguards adopted to preserve the authenticity, legitimacy, and proper attribution of the content published herein.
 
-Todos los derechos reservados.
-
-
+All rights reserved.
 
 ---
 
 <div align="center">
 
-**Ultima Actualización: 30 / 07 / 2026**
+**Last Updated: August 17, 2026**
 
 </div>
