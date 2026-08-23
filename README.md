@@ -22,6 +22,20 @@
 
 <br>
 
+
+<h2 align="center">Recognized Technical Expertise</h2>
+
+<div align="center">
+
+| ![Recruiter 1](Recruiter1.png) | ![Recruiter 2](Recruiter2.png) | ![Recruiter 3](Recruiter3.png) |
+|--------------------------------|--------------------------------|--------------------------------|
+| <div align="center">NewCombin</div> | <div align="center">Solvo Global</div> | <div align="center">BAUFEST</div> |
+
+</div>
+
+
+<br>
+
 <h2 align="center">
   Web Solutions
 </h2>
